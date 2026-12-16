@@ -107,6 +107,12 @@ tr.best td, tr.best th { font-weight: 700; color: var(--accent); }
 .bib .copy { position: absolute; top: 12px; right: 12px; font-size: 13px; padding: 7px 12px; background: var(--card); }
 
 /* More research */
+.topbar-actions { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
+.cv-btn { padding: 0 14px; height: 36px; font-size: 14px; }
+.contact { display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; margin-top: 56px; padding: 20px 24px; border: 1px solid var(--border); border-radius: 14px; background: var(--surface); }
+.contact p { margin: 0; font-size: 15px; }
+.contact p span { display: block; margin-top: 2px; color: var(--muted); }
+.contact-links { display: flex; flex-wrap: wrap; gap: 8px; }
 .more { padding: 56px 0 24px; }
 .more h2 { font-size: 26px; margin: 0 0 18px; }
 .more-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }

@@ -45,7 +45,10 @@ sitemap: true
       <span class="here">NAS for mammography</span>
     </nav>
     <nav class="toc" aria-label="On this page"><a href="#abstract">Abstract</a><a href="#method">Method</a><a href="#experiments">Experiments</a><a href="#results">Results</a></nav>
-    <button class="icon-btn" id="theme-btn" aria-label="Toggle dark mode"><svg class="i" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg></button>
+    <div class="topbar-actions">
+      <a class="btn cv-btn" href="/docs/aissam-djahnine-cv.pdf">CV</a>
+      <button class="icon-btn" id="theme-btn" aria-label="Toggle dark mode"><svg class="i" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9z"/></svg></button>
+    </div>
   </div>
 </header>
 
@@ -103,6 +106,8 @@ sitemap: true
       </section>
 
     </div>
+
+    {% include project-contact.html %}
 
     <section class="more" aria-labelledby="more-title">
       <h2 class="serif" id="more-title">More research</h2>
